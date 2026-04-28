@@ -1,20 +1,17 @@
-# Elite Go Systems Architect Kursu
+# Level 8: level8
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Sarsılan Gök Kubbe! Bir Retry döngüsü uygula.
 
-Gereksinimler:
-- **Go**: Sürüm 1.22+
-- **Git**
+### 📝 Özet
+Geçici hatalar.
 
-Nasıl Başlanır:
-1. İlk branch'e geçiş yapın:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. `README.md` dosyasını okuyun.
+### ⌨️ Sözdizimi Yardımı
+Sayaçlı `for` döngüleri.
+
+### 📚 En İyi Kaynaklar
+- [Go by Example: Errors](https://gobyexample.com/errors)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
