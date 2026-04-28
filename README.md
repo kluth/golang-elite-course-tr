@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kursu
+# Level 18: level18
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Ulaklar Zinciri! Chain of Responsibility ile mesajlar, Command ile emirler.
 
-Gereksinimler:
-- **Go**: Sürüm 1.22+
-- **Git**
+### 📝 Özet
+İşleme hatları.
 
-Nasıl Başlanır:
-1. İlk branch'e geçiş yapın:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. `README.md` dosyasını okuyun.
+### ⌨️ Sözdizimi Yardımı
+Bağlı liste işleyicileri.
+
+### 📚 En İyi Kaynaklar
+- [Chain of Responsibility](https://refactoring.guru/design-patterns/chain-of-responsibility/go/example)
+- [Command](https://refactoring.guru/design-patterns/command/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
