@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kursu
+# Level 13: level13
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+İpek Yolu! Adapter ve Bridge ile ticaret yollarını bağla.
 
-Gereksinimler:
-- **Go**: Sürüm 1.22+
-- **Git**
+### 📝 Özet
+Arayüz çevirisi.
 
-Nasıl Başlanır:
-1. İlk branch'e geçiş yapın:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. `README.md` dosyasını okuyun.
+### ⌨️ Sözdizimi Yardımı
+Yapı gömme (embedding).
+
+### 📚 En İyi Kaynaklar
+- [Adapter](https://refactoring.guru/design-patterns/adapter/go/example)
+- [Bridge](https://refactoring.guru/design-patterns/bridge/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
