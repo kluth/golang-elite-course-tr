@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kursu
+# Level 14: level14
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Hayat Ağacı! Composite ile dalları, Decorator ile süsleri yönet.
 
-Gereksinimler:
-- **Go**: Sürüm 1.22+
-- **Git**
+### 📝 Özet
+Bileşen kompozisyonu.
 
-Nasıl Başlanır:
-1. İlk branch'e geçiş yapın:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. `README.md` dosyasını okuyun.
+### ⌨️ Sözdizimi Yardımı
+Arayüz sarmalayıcılar.
+
+### 📚 En İyi Kaynaklar
+- [Composite](https://refactoring.guru/design-patterns/composite/go/example)
+- [Decorator](https://refactoring.guru/design-patterns/decorator/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
