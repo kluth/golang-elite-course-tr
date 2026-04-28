@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kursu
+# Level 11: level11
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Kutlu Hakan! Tek bir lider (Singleton) ve ordular için prototipler.
 
-Gereksinimler:
-- **Go**: Sürüm 1.22+
-- **Git**
+### 📝 Özet
+Singleton yapısı.
 
-Nasıl Başlanır:
-1. İlk branch'e geçiş yapın:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. `README.md` dosyasını okuyun.
+### ⌨️ Sözdizimi Yardımı
+`sync.Once`
+
+### 📚 En İyi Kaynaklar
+- [Singleton](https://refactoring.guru/design-patterns/singleton/go/example)
+- [Prototype](https://refactoring.guru/design-patterns/prototype/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
